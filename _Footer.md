@@ -1,0 +1,1 @@
+AndriiHlukhovskyi UKR. Data.18.10.1982. karta pobytu.RR6076601. Sumy. Number Ewidencyjny/pesel.82101818876. (visa)debit,4251251343182165. T.play'575058180._Глуховский Андрей Николаевич.г Суми.
